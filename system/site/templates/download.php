@@ -21,6 +21,8 @@ $image_count = count($gallery->get_images());
 $missing_image_count = $gallery->get_missing_image_count();
 
 if( ! $gallery->is_zipfile_ready() && isset($query_parameters['create']) ) {
+	// release session lock before generating the zip batch
+	session_write_close();
 	$missing_image_count = $gallery->add_batch_to_zip();
 }
 

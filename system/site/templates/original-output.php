@@ -12,4 +12,7 @@ if( ! $core ) exit;
 
 $image = $core->route->get('image');
 
+// release session lock before outputting the image
+session_write_close();
+
 $image->output_original();
