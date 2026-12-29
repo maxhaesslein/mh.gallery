@@ -173,7 +173,7 @@ The language file contains an array of strings. The left side is the original st
 
 The admin area lists all available galleries, even secret and hidden ones, and even if the website index is disabled.
 
-The admin area is disabled by default. To enable it, add `'admin_area' => '{password-hash}'` to the `custom/config.php`, where `{password-hash}` is a hashed password. To create this password hash, open `/admin/create-hash` on your website (for example, `https://www.example.com/admin/create-hash`).
+The admin area is disabled by default. To enable it, add `'admin_password' => '{password-hash}'` to the `custom/config.php`, where `{password-hash}` is a hashed password (not just `true`). To create this password hash, open `/admin/create-hash` on your website (for example, `https://www.example.com/admin/create-hash`).
 
 After adding this config option, the admin area is available at the `/admin` path of your website.
 
