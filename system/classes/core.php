@@ -17,6 +17,7 @@ class Core {
 	public $config;
 	public $gallery;
 	public $route;
+	public $language;
 
 	public $rate_limit_exceeded = false;
 	public $gallery_rate_limit_exceeded = false;

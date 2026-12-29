@@ -466,7 +466,7 @@ class Gallery {
 		$description = $this->get_config('description');
 
 		$allowed_tags = get_config('allowed_tags');
-		if( $allowed_tags ) {
+		if( $allowed_tags && $description !== null ) {
 			$description = strip_tags( $description, $allowed_tags );
 		}
 
