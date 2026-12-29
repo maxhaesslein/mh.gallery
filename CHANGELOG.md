@@ -1,5 +1,11 @@
 # Changelog
 
+## v.0.13.1
+
+- faster thumbnail and zip generation (we now close the PHP session before image/zip generation, so parallel thumbnail requests are no longer serialized by the session lock)
+- fixed some PHP deprecated notices
+- fixed the config name for the admin area in the README (`admin_password` is correct, not `admin_area` as the README previously stated)
+
 ## v.0.13.0
 
 **breaking change:** the options `png_enabled`, `gif_enabled`, `webp_enabled` and `avif_enabled` were removed and replaced by the `srcset` option (and the existing `image_extensions` option); the avif srcset is now disabled by default to provide faster image generation
